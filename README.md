@@ -38,7 +38,7 @@ Related:
 
 ### Prerequisites
 
-- Ruby `3.4.9`
+- Ruby `3.4.13`
 - Node.js `24.8.0`
 - `pnpm`
 - PostgreSQL
