@@ -14,9 +14,9 @@ permissions:
 
 jobs:
   smoke:
-    uses: shakacode/react_on_rails/.github/workflows/demo-fleet-smoke.yml@9fe6fc5b46b0e8f3266cccc240aa50383d26b931
+    uses: shakacode/react_on_rails/.github/workflows/demo-fleet-smoke.yml@a296e6b6abbf71a6515c5dac2573b36eb6de98c2
     with:
-      ruby-version: "3.4.3"
+      ruby-version: "3.4.13"
       node-version: "24.8.0"
       install-command: >-
         sudo apt-get update && sudo apt-get install --no-install-recommends -y libvips42 &&
